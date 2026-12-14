@@ -3,7 +3,7 @@
 Cybersecurity student at Sacramento City College (A.S. in progress), building hands-on skills through my first homelab.
 
 ## 🔐 What I'm Working On
-- **[Homelab Project](link-to-repo)**: a home network lab where I practice security fundamentals and document everything I learn
+- **[Homelab Project](https://github.com/itsmetemp0/Homelab.awesome): a home network lab where I practice security fundamentals and document everything I learn
 - Focus areas: network security, system hardening, and virtualization
 
 ## 🛠️ Tools & Tech
