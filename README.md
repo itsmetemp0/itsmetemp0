@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Giovanni 👋
 
-<!--
-**itsmetemp0/itsmetemp0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybersecurity student at Sacramento City College (A.S. in progress), building hands-on skills through my first homelab.
 
-Here are some ideas to get you started:
+## 🔐 What I'm Working On
+- **[Homelab Project](link-to-repo)**: a home network lab where I practice security fundamentals and document everything I learn
+- Focus areas: network security, system hardening, and virtualization
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tools & Tech
+<!-- Update as your lab grows -->
+- Virtualization: [e.g., Proxmox / VirtualBox]
+- Networking: [e.g., pfSense / VLANs]
+- Monitoring: [e.g., Wazuh / Security Onion]
+- OS: Linux, Windows
+
+## 📚 Off the Clock
+Comic book collector. A blog is in the works, and I'll link it here when it launches.
+
+## 📫 Connect
+- Email: [Delarosagiovanni08@gmail.com]
+- LinkedIn: (https://www.linkedin.com/in/giovanni-d-747422367/)
+- Blog: *coming soon*
